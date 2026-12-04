@@ -1,7 +1,15 @@
+
 import React from 'react';
 
-export function Pagination({currentPage, totalPages, onChange}) {
-  const pages = Array.from({length: totalPages}, (_, i) => i + 1);
+export function Pagination({
+  currentPage,
+  totalPages,
+  onChange
+}) {
+  const pages = Array.from(
+    { length: Math.min(totalPages, 20) },
+    (_, i) => i + 1
+  );
 
   function goPrevious() {
     if (currentPage > 1) {
@@ -10,26 +18,26 @@ export function Pagination({currentPage, totalPages, onChange}) {
   }
 
   function goNext() {
-    if (currentPage < totalPages) {
+    if (currentPage < pages.length) {
       onChange(currentPage + 1);
     }
   }
 
   return (
-    <nav className="pagination" aria-label="Пагинация">
+    <nav
+      className="pagination"
+      data-testid="pagination"
+      aria-label="Пагинация"
+    >
       <button
         type="button"
         className="pagination-button"
-        data-testid="page-previous"
-        aria-disabled={currentPage === 1}
+        data-testid="pagination-prev"
+        disabled={currentPage === 1}
         onClick={goPrevious}
       >
         ← Назад
       </button>
-
-      <span className="pagination-indicator" data-testid="page-indicator">
-        {currentPage} / {totalPages}
-      </span>
 
       {pages.map((page) => (
         <button
@@ -40,8 +48,10 @@ export function Pagination({currentPage, totalPages, onChange}) {
               ? 'pagination-button pagination-button-active'
               : 'pagination-button'
           }
-          data-testid="page-number"
-          aria-current={page === currentPage ? 'page' : undefined}
+          data-testid="pagination-page"
+          aria-current={
+            page === currentPage ? 'page' : undefined
+          }
           onClick={() => onChange(page)}
         >
           {page}
@@ -51,8 +61,8 @@ export function Pagination({currentPage, totalPages, onChange}) {
       <button
         type="button"
         className="pagination-button"
-        data-testid="page-next"
-        aria-disabled={currentPage === totalPages}
+        data-testid="pagination-next"
+        disabled={currentPage >= pages.length}
         onClick={goNext}
       >
         Вперёд →
