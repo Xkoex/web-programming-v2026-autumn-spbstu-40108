@@ -22,16 +22,18 @@ export function Pagination({currentPage, totalPages, onChange}) {
   return (
     <nav className="pagination" data-testid="pagination" aria-label="Пагинация">
       <span className="pagination-alias" data-testid="pagination-prev">
-        <button
-          type="button"
-          className="pagination-button pagination-navigation"
-          data-testid="page-previous"
-          aria-label="Предыдущая страница"
-          disabled={currentPage === 1}
-          onClick={goPrevious}
-        >
-          ← Назад
-        </button>
+        <span data-testid="page-prev">
+          <button
+            type="button"
+            className="pagination-button pagination-navigation"
+            data-testid="page-previous"
+            aria-label="Предыдущая страница"
+            disabled={currentPage === 1}
+            onClick={goPrevious}
+          >
+            ← Назад
+          </button>
+        </span>
       </span>
 
       <span
