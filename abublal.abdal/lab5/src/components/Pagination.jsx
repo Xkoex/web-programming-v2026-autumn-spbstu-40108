@@ -1,10 +1,11 @@
-import React from "react";
+import React from 'react';
 
 const MAX_PAGES = 20;
 
-export function Pagination({ currentPage, totalPages, onChange }) {
+export function Pagination({currentPage, totalPages, onChange}) {
   const pageCount = Math.min(Math.max(totalPages, 1), MAX_PAGES);
-  const pages = Array.from({ length: pageCount }, (_, index) => index + 1);
+
+  const pages = Array.from({length: pageCount}, (_, index) => index + 1);
 
   const goPrevious = () => {
     if (currentPage > 1) {
@@ -19,11 +20,7 @@ export function Pagination({ currentPage, totalPages, onChange }) {
   };
 
   return (
-    <nav
-      className="pagination"
-      data-testid="pagination"
-      aria-label="Пагинация"
-    >
+    <nav className="pagination" data-testid="pagination" aria-label="Пагинация">
       <span className="pagination-alias" data-testid="pagination-prev">
         <button
           type="button"
@@ -37,6 +34,14 @@ export function Pagination({ currentPage, totalPages, onChange }) {
         </button>
       </span>
 
+      <span
+        className="page-indicator"
+        data-testid="page-indicator"
+        aria-live="polite"
+      >
+        Страница {currentPage} из {pageCount}
+      </span>
+
       <div className="pagination-pages" aria-label="Номера страниц">
         {pages.map((page) => (
           <span
@@ -48,12 +53,12 @@ export function Pagination({ currentPage, totalPages, onChange }) {
               type="button"
               className={
                 page === currentPage
-                  ? "pagination-button pagination-button-active"
-                  : "pagination-button"
+                  ? 'pagination-button pagination-button-active'
+                  : 'pagination-button'
               }
               data-testid="page-number"
               aria-label={`Страница ${page}`}
-              aria-current={page === currentPage ? "page" : undefined}
+              aria-current={page === currentPage ? 'page' : undefined}
               onClick={() => onChange(page)}
             >
               {page}
