@@ -25,7 +25,7 @@ export function Pagination({currentPage, totalPages, onChange}) {
         <button
           type="button"
           className="pagination-button pagination-navigation"
-          data-testid="page-prev"
+          data-testid="page-previous"
           aria-label="Предыдущая страница"
           disabled={currentPage === 1}
           onClick={goPrevious}
