@@ -7,7 +7,7 @@
   color: #242424;
   background: #f4f5f7;
   font-synthesis: none;
-  text-rendering: optimizeLegibility;
+  text-rendering: optimizelegibility;
 }
 
 body {
@@ -59,7 +59,7 @@ button {
   background: #fff;
   border: 1px solid #e8e8e8;
   border-radius: 12px;
-  box-shadow: 0 3px 12px rgb(0 0 0 / 5%);
+  box-shadow: 0 3px 12px rgb(0 0 0 / 0.05);
 }
 
 .book-card-cover {
@@ -130,6 +130,10 @@ button {
   gap: 8px;
 }
 
+.pagination-alias {
+  display: inline-flex;
+}
+
 .pagination-button {
   min-width: 42px;
   min-height: 40px;
@@ -139,17 +143,19 @@ button {
   border: 1px solid #d8d8d8;
   border-radius: 7px;
   cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
-}
-
-.pagination-button:hover:not(:disabled) {
-  background: #edf2ff;
-  border-color: #9db5f5;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
 }
 
 .pagination-button:disabled {
   cursor: not-allowed;
   opacity: 0.45;
+}
+
+.pagination-button:hover:not(:disabled) {
+  background: #edf2ff;
+  border-color: #9db5f5;
 }
 
 .pagination-button-active,
@@ -163,14 +169,14 @@ button {
   min-width: 100px;
 }
 
-@media (max-width: 768px) {
+@media (width <= 768px) {
   .book-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
   }
 }
 
-@media (max-width: 480px) {
+@media (width <= 480px) {
   body {
     padding: 22px 12px;
   }

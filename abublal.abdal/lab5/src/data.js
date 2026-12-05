@@ -1,3 +1,4 @@
+const assetBase = import.meta.env.BASE_URL;
 
 export const books = [
   {
@@ -8,7 +9,7 @@ export const books = [
     description:
       "A classic novel about wealth, love, ambition and the American Dream.",
     price: 650,
-    cover: "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg"
+    cover: `${assetBase}covers/book-1.svg`,
   },
   {
     id: 2,
@@ -18,7 +19,7 @@ export const books = [
     description:
       "A powerful story about justice, morality and childhood in the American South.",
     price: 720,
-    cover: "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg"
+    cover: `${assetBase}covers/book-2.svg`,
   },
   {
     id: 3,
@@ -28,7 +29,7 @@ export const books = [
     description:
       "A dystopian novel about totalitarianism, surveillance and individual freedom.",
     price: 590,
-    cover: "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg"
+    cover: `${assetBase}covers/book-3.svg`,
   },
   {
     id: 4,
@@ -38,7 +39,7 @@ export const books = [
     description:
       "A romantic novel exploring relationships, social expectations and personal growth.",
     price: 550,
-    cover: "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg"
+    cover: `${assetBase}covers/book-4.svg`,
   },
   {
     id: 5,
@@ -48,7 +49,7 @@ export const books = [
     description:
       "A psychological novel about guilt, morality and the consequences of crime.",
     price: 790,
-    cover: "https://covers.openlibrary.org/b/isbn/9780140449136-L.jpg"
+    cover: `${assetBase}covers/book-5.svg`,
   },
   {
     id: 6,
@@ -58,7 +59,7 @@ export const books = [
     description:
       "An adventurous fantasy story about Bilbo Baggins and an unexpected journey.",
     price: 850,
-    cover: "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg"
+    cover: `${assetBase}covers/book-6.svg`,
   },
   {
     id: 7,
@@ -68,7 +69,7 @@ export const books = [
     description:
       "A philosophical story about dreams, destiny and discovering one's purpose.",
     price: 490,
-    cover: "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg"
+    cover: `${assetBase}covers/book-7.svg`,
   },
   {
     id: 8,
@@ -78,7 +79,7 @@ export const books = [
     description:
       "A charming adventure about a clever fox who outsmarts three farmers.",
     price: 430,
-    cover: "https://covers.openlibrary.org/b/isbn/9780140328721-L.jpg"
+    cover: `${assetBase}covers/book-8.svg`,
   },
   {
     id: 9,
@@ -88,6 +89,6 @@ export const books = [
     description:
       "A thrilling mystery involving investigation, secrets and unexpected discoveries.",
     price: 920,
-    cover: "https://covers.openlibrary.org/b/isbn/9780307474278-L.jpg"
-  }
+    cover: `${assetBase}covers/book-9.svg`,
+  },
 ];
