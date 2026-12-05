@@ -1,16 +1,16 @@
-import React, {StrictMode} from 'react';
-import {createRoot} from 'react-dom/client';
-import {App} from './App.jsx';
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import { App } from './App.jsx';
 import './styles.css';
 
-const rootElement = document.querySelector('[data-testid="app"]');
+const rootElement = document.getElementById('root');
 
 if (!rootElement) {
-  throw new Error('Корневой элемент приложения не найден.');
+  throw new Error('Корневой элемент #root не найден.');
 }
 
 createRoot(rootElement).render(
-  <StrictMode>
+  <React.StrictMode>
     <App />
-  </StrictMode>,
+  </React.StrictMode>
 );

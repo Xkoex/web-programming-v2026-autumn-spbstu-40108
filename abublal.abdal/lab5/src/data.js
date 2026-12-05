@@ -1,83 +1,93 @@
+
 export const books = [
   {
     id: 1,
-    title: 'Мастер и Маргарита',
-    author: 'М. Булгаков',
-    rating: 4.8,
-    description: 'Роман о добре и зле, любви и трусости.',
-    price: 890,
-    cover: 'linear-gradient(135deg, #667eea, #764ba2)',
+    title: "The Great Gatsby",
+    author: "F. Scott Fitzgerald",
+    rating: 4.5,
+    description:
+      "A classic novel about wealth, love, ambition and the American Dream.",
+    price: 650,
+    cover: "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg"
   },
   {
     id: 2,
-    title: 'Преступление и наказание',
-    author: 'Ф. Достоевский',
-    rating: 4.7,
-    description: 'История бывшего студента Раскольникова.',
-    price: 750,
-    cover: 'linear-gradient(135deg, #f093fb, #f5576c)',
+    title: "To Kill a Mockingbird",
+    author: "Harper Lee",
+    rating: 4.8,
+    description:
+      "A powerful story about justice, morality and childhood in the American South.",
+    price: 720,
+    cover: "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg"
   },
   {
     id: 3,
-    title: 'Война и мир',
-    author: 'Л. Толстой',
-    rating: 4.9,
-    description: 'Эпопея о России в эпоху Наполеоновских войн.',
-    price: 1290,
-    cover: 'linear-gradient(135deg, #4facfe, #00f2fe)',
+    title: "1984",
+    author: "George Orwell",
+    rating: 4.7,
+    description:
+      "A dystopian novel about totalitarianism, surveillance and individual freedom.",
+    price: 590,
+    cover: "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg"
   },
   {
     id: 4,
-    title: '1984',
-    author: 'Дж. Оруэлл',
+    title: "Pride and Prejudice",
+    author: "Jane Austen",
     rating: 4.6,
-    description: 'Антиутопия о тоталитарном обществе.',
-    price: 680,
-    cover: 'linear-gradient(135deg, #43e97b, #38f9d7)',
+    description:
+      "A romantic novel exploring relationships, social expectations and personal growth.",
+    price: 550,
+    cover: "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg"
   },
   {
     id: 5,
-    title: 'Гарри Поттер и философский камень',
-    author: 'Дж. Роулинг',
+    title: "Crime and Punishment",
+    author: "Fyodor Dostoevsky",
     rating: 4.9,
-    description: 'Первая книга о юном волшебнике.',
-    price: 950,
-    cover: 'linear-gradient(135deg, #fa709a, #fee140)',
+    description:
+      "A psychological novel about guilt, morality and the consequences of crime.",
+    price: 790,
+    cover: "https://covers.openlibrary.org/b/isbn/9780140449136-L.jpg"
   },
   {
     id: 6,
-    title: 'Три товарища',
-    author: 'Э. М. Ремарк',
-    rating: 4.7,
-    description: 'История дружбы и любви в послевоенной Германии.',
-    price: 820,
-    cover: 'linear-gradient(135deg, #30cfd0, #330867)',
+    title: "The Hobbit",
+    author: "J. R. R. Tolkien",
+    rating: 4.8,
+    description:
+      "An adventurous fantasy story about Bilbo Baggins and an unexpected journey.",
+    price: 850,
+    cover: "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg"
   },
   {
     id: 7,
-    title: 'Отцы и дети',
-    author: 'И. Тургенев',
-    rating: 4.5,
-    description: 'Конфликт поколений в русской литературе.',
-    price: 590,
-    cover: 'linear-gradient(135deg, #a8edea, #fed6e3)',
+    title: "The Alchemist",
+    author: "Paulo Coelho",
+    rating: 4.4,
+    description:
+      "A philosophical story about dreams, destiny and discovering one's purpose.",
+    price: 490,
+    cover: "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg"
   },
   {
     id: 8,
-    title: 'Дюна',
-    author: 'Ф. Герберт',
-    rating: 4.8,
-    description: 'Научно-фантастическая сага о планете Арракис.',
-    price: 1100,
-    cover: 'linear-gradient(135deg, #ff9a9e, #fad0c4)',
+    title: "Fantastic Mr Fox",
+    author: "Roald Dahl",
+    rating: 4.5,
+    description:
+      "A charming adventure about a clever fox who outsmarts three farmers.",
+    price: 430,
+    cover: "https://covers.openlibrary.org/b/isbn/9780140328721-L.jpg"
   },
   {
     id: 9,
-    title: 'Тень горы',
-    author: 'Г. Д. Робертс',
-    rating: 4.4,
-    description: 'Продолжение романа «Шантарам».',
-    price: 980,
-    cover: 'linear-gradient(135deg, #ffecd2, #fcb69f)',
-  },
+    title: "The Girl with the Dragon Tattoo",
+    author: "Stieg Larsson",
+    rating: 4.6,
+    description:
+      "A thrilling mystery involving investigation, secrets and unexpected discoveries.",
+    price: 920,
+    cover: "https://covers.openlibrary.org/b/isbn/9780307474278-L.jpg"
+  }
 ];

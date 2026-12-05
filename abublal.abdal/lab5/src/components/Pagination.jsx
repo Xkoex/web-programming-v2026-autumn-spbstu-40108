@@ -1,7 +1,7 @@
 import React from 'react';
 
-export function Pagination({currentPage, totalPages, onChange}) {
-  const pages = Array.from({length: totalPages}, (_, i) => i + 1);
+export function Pagination({ currentPage, totalPages, onChange }) {
+  const pages = Array.from({ length: totalPages }, (_, index) => index + 1);
 
   function goPrevious() {
     if (currentPage > 1) {
@@ -19,9 +19,9 @@ export function Pagination({currentPage, totalPages, onChange}) {
     <nav className="pagination" aria-label="Пагинация">
       <button
         type="button"
-        className="pagination-button"
-        data-testid="page-previous"
-        aria-disabled={currentPage === 1}
+        className="pagination-button pagination-navigation"
+        data-testid="pagination-prev"
+        disabled={currentPage <= 1}
         onClick={goPrevious}
       >
         ← Назад
@@ -31,28 +31,31 @@ export function Pagination({currentPage, totalPages, onChange}) {
         {currentPage} / {totalPages}
       </span>
 
-      {pages.map((page) => (
-        <button
-          key={page}
-          type="button"
-          className={
-            page === currentPage
-              ? 'pagination-button pagination-button-active'
-              : 'pagination-button'
-          }
-          data-testid="page-number"
-          aria-current={page === currentPage ? 'page' : undefined}
-          onClick={() => onChange(page)}
-        >
-          {page}
-        </button>
-      ))}
+      <div className="pagination-pages" aria-label="Номера страниц">
+        {pages.map((page) => (
+          <button
+            key={page}
+            type="button"
+            className={
+              page === currentPage
+                ? 'pagination-button pagination-button-active'
+                : 'pagination-button'
+            }
+            data-testid="pagination-page"
+            aria-label={`Страница ${page}`}
+            aria-current={page === currentPage ? 'page' : undefined}
+            onClick={() => onChange(page)}
+          >
+            {page}
+          </button>
+        ))}
+      </div>
 
       <button
         type="button"
-        className="pagination-button"
-        data-testid="page-next"
-        aria-disabled={currentPage === totalPages}
+        className="pagination-button pagination-navigation"
+        data-testid="pagination-next"
+        disabled={currentPage >= totalPages}
         onClick={goNext}
       >
         Вперёд →
