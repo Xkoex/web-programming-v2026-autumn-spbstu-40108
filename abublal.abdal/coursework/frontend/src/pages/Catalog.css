@@ -1,0 +1,39 @@
+/* تصميم أزرار الترتيب (Chips) */
+.catalog-header {
+  display: flex;
+  flex-direction: column; /* وضعنا العدد فوق والترتيب تحته */
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.chips {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: transparent;
+  border: none;
+  color: var(--blue);
+  font-family: var(--font-family);
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline dashed;
+  text-underline-offset: 4px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.chip:hover {
+  background: var(--light);
+}
+
+.chip.active {
+  background: var(--light-blue);
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}

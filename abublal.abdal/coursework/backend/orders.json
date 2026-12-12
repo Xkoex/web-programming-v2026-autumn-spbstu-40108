@@ -1,0 +1,52 @@
+[
+  {
+    "customer": {
+      "phone": "assad",
+      "email": ""
+    },
+    "fulfillment": "pickup",
+    "address": "",
+    "payment": "cash",
+    "giftWrap": true,
+    "items": [
+      {
+        "id": 5,
+        "name": "Часы с GPS трекером Geozon Active черные (G-W03PNK)",
+        "price": 5490,
+        "image": "/image_5.png",
+        "quantity": 1
+      },
+      {
+        "id": 4,
+        "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ черный",
+        "price": 34990,
+        "image": "/image_4.png",
+        "quantity": 1
+      },
+      {
+        "id": 9,
+        "name": "Наушники True Wireless Huawei FreeBuds SE 2 10016 белые",
+        "price": 2990,
+        "image": "/image_9.png",
+        "quantity": 1
+      },
+      {
+        "id": 18,
+        "name": "Умный ночник Sber \"Кошка\" оранжевый",
+        "price": 1590,
+        "image": "/image_18.png",
+        "quantity": 1
+      },
+      {
+        "id": 26,
+        "name": "Умный чемодан-скутер Airwheel SE3i серый",
+        "price": 89990,
+        "image": "/image_26.png",
+        "quantity": 1
+      }
+    ],
+    "totalPrice": 135050,
+    "id": 1797086864103,
+    "date": "12.12.2026, 17:47:44"
+  }
+]

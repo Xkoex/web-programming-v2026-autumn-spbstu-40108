@@ -1,0 +1,94 @@
+/* حاوية سجل الطلبات */
+.orders-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* بطاقة الطلب */
+.order-card {
+  background: var(--color-white);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+/* رأس البطاقة (رقم الطلب والتاريخ) */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.order-id {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--color-primary);
+}
+
+.order-date {
+  color: var(--color-gray);
+  font-size: 14px;
+}
+
+/* تفاصيل الطلب */
+.order-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-items-preview {
+  flex: 1;
+}
+
+.order-items-preview ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: var(--color-dark);
+}
+
+.order-items-preview li {
+  margin-bottom: 5px;
+  font-size: 15px;
+}
+
+.order-summary-info {
+  text-align: right;
+  min-width: 200px;
+}
+
+.order-total {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 5px;
+}
+
+.order-status {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* حالة عدم وجود طلبات */
+.no-orders {
+  text-align: center;
+  padding: 80px 20px;
+  background: var(--color-white);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+}
+
+.no-orders h2 {
+  margin-bottom: 15px;
+  color: var(--color-dark);
+}
